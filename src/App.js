@@ -1,6 +1,9 @@
 
 import './App.css';
-import UseStateInitializer from './Hooks-In-React/UseStateInitializer';
+import UseState from './Hooks-In-React/UseState';
+import UseStateInObj from './Hooks-In-React/UseStateInObj'
+import Function from './FunctionComponent/Function'
+import Class from './ClassComponent/Class'
 
 function App() {
   return (
@@ -9,7 +12,8 @@ function App() {
     <Function/>
     <UseState/>
     <UseStateInObj/> */}
-    <UseStateInitializer/>
+    {/* <UseStateInitializer/> */}
+    <UseState/>
     </>
   );
 }

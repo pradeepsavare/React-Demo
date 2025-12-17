@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useState,useEffect } from 'react'
 
 function UseState() {
     const [num, setNum] = useState(0);
@@ -7,6 +7,10 @@ function UseState() {
     const [age, setAge] = useState(18);
     const [name, setName] = useState("Raju");
     const [ageinc,setAgeinc] = useState(20);
+
+     useEffect(()=>{
+            document.title = `Count: ${num}`
+        },[num]);
 
     function increase() {
         setNum(num + 1);

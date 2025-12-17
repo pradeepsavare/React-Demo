@@ -1,9 +1,7 @@
 
 import './App.css';
-import UseState from './Hooks-In-React/UseState';
-import UseStateInObj from './Hooks-In-React/UseStateInObj'
-import Function from './FunctionComponent/Function'
-import Class from './ClassComponent/Class'
+
+import LayoutEffectExample from './Hooks-In-React/LayoutEffectExample';
 
 function App() {
   return (
@@ -13,7 +11,7 @@ function App() {
     <UseState/>
     <UseStateInObj/> */}
     {/* <UseStateInitializer/> */}
-    <UseState/>
+    <LayoutEffectExample/>
     </>
   );
 }

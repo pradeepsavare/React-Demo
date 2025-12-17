@@ -1,13 +1,16 @@
 
 import './App.css';
-import Class from './ClassComponent/Class';
-import Function from './FunctionComponent/Function';
+
+
+import UseStateInObj from './Hooks-In-React/UseStateInObj';
 
 function App() {
   return (
     <>
-    <Class/>
-    <Function/>
+    {/* <Class/>
+    <Function/> */}
+    {/* <UseState/> */}
+    <UseStateInObj/>
     </>
   );
 }
